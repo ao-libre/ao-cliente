@@ -2,31 +2,31 @@
 Cant=5
 
 [S1]
-Desc=Server Minehost - Alkon 0.13.X
-IP=45.235.98.29
-PJ=24582
+Desc=Muddyao
+IP=181.9.117.63
+PJ=7666
 Mundo=Alkon
 
 [S2]
-Desc=Server Europa - Alkon 0.13.X
-IP=185.229.243.180
+Desc=Muddyao
+IP=181.9.117.63
 PJ=7666
 Mundo=Alkon
 
 [S3]
-Desc=Servidor Local | Modo:Alkon 0.13.X
-IP=localhost
+Desc=Muddyao
+IP=181.9.117.63
 PJ=7666
 Mundo=Alkon
 
 [S4]
-Desc=EternalDragons AO | Modo:Alkon 0.13.X
-IP=160.20.247.150
+Desc=Muddyao
+IP=181.9.117.63
 PJ=24582
 Mundo=Alkon
 
 [S5]
-Desc=Servidor AOGolang | Modo:Alkon 0.13.X
-IP=45.235.98.205
+Desc=Muddyao
+IP=181.9.117.63
 PJ=7666
 Mundo=Alkon
